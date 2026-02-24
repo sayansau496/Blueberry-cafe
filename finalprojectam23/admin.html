@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html>
+<head>
+	
+	<title>Business Website</title>
+	<style>
+		.body
+		{
+			bgcolor:#000000;
+			
+		}
+		.head
+		{
+			width:100%;
+			float:left;
+		}
+		.logo
+		{
+			width:30%;
+			float:left;
+		}
+		
+		.logotxt
+		{
+			width:40%;
+			float:left;
+		}
+		.logotxt h1
+		{
+			color:#ff0000;
+			font-family:Lucida Calligraphy;
+			font-size:60px;
+			border:2px solid yellow;
+
+		}
+		.logotxt h1:hover
+		{
+			color:#00ff00;
+		}
+		.menu 
+		{
+			background-color:#000;
+			float:left;
+			width:200%;
+			
+		}
+		.menu ul
+		{
+			text-decoration:none;
+
+		}
+		.menu ul li {
+			display:inline;
+
+		}
+		.menu ul li a {
+			text-decoration: none;
+			font-family:Charlemagne Std;
+			font-size:20px;
+			margin-left:10px;
+
+
+		}
+		.menu ul li a:hover
+		{
+			color:#ff0;
+		}
+		    @media screen and (max-width:800px) {
+  .menu ul li {
+    width: 100%; /* The width is 100%, when the viewport is 800px or smaller */
+  }
+}
+@media screen and (max-width:800px) {
+  .buynow{
+    width:50%;
+    text-align:center; /* The width is 100%, when the viewport is 800px or smaller */
+  }
+}
+.main h1
+		{
+			width:100%;
+			float:left;
+			font-size:60px;
+			font-family:Algerian;
+			color:#ffffff;
+		}
+		//.image
+		{
+			width:50%;
+			float:right;
+		}
+
+.main p
+{
+	width:50%;
+	float:right;
+	color:#ffffff;
+	font-size:20px;
+	font-family:Lucida Calligraphy;
+}
+    
+   
+
+    
+    
+
+		.slider
+		{
+			float:left;
+			width:100%;
+			height:500px;
+			/*clip path:polygon(72% 0, 100% 0, 100% 100%, 0 100%, 0% 38%);*/
+			/*background color:red*/
+		}
+		.slider img
+		{
+			height:450px;
+			width:100%;
+			/*clip path:polygon(72% 0, 100% 0, 100% 100%, 0 100%, 0% 38%);*/
+			position:relative;
+			bottom:10px;
+		}
+		<img class="myslides" src="1.jpg">
+		<img class="myslides" src="2.jpg">
+		<img class="myslides" src="3.webp">
+		<img class="myslides" src="4.avif">
+		<img class="myslides" src="5.jpg">
+		<!--end slider-->
+
+		.home
+		{
+			width:100%;
+			float:left;
+
+		}
+		.home h3
+		{
+
+			text-align:center;
+			font-family:Algerian;
+			color:#FF4500;
+
+		}
+		.banner img
+		{
+			height:600px;
+			width:100%;
+		}
+
+		.desc h3:hover
+		{
+			color:#6600ff;
+		}
+		
+		
+
+		
+		.footer
+		{
+      margin-top:0px;
+			width:100%;
+			float:left;
+			background:#000;
+		}
+		.menu2
+		{
+			width:20%;
+			float:left;
+			margin-left:50px;
+
+		}
+        .menu2 li{
+        	
+           list-style:none;
+           margin:0;
+           padding:0;
+           width:60%;
+           
+        }
+        .menu2 li a{
+        	color:#32CD32;
+        }
+
+        .menu2 li a:hover
+        {
+        	color:#FFFFFF;
+        }
+        .banner {
+  position: relative;
+  width: 100%;
+}
+
+
+.image {
+  opacity: 1;
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: .5s ease;
+  backface-visibility: hidden;
+}
+
+.bannertxt {
+  transition: .5s ease;
+  opacity: 0;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+
+
+.banner:hover .image {
+  opacity: 0.6;
+}
+
+.banner:hover .bannertxt {
+  opacity: 1;
+}
+
+.text {
+  //background-color: #04AA6D;
+  color:#F5C26B;
+  font-family:Brush Script Std;
+  font-size: 32px;
+  padding: 16px 32px;
+}
+    
+    .buynow
+    {
+    	margin-left:50px;
+    	border:2px solid white;
+    	font-size:20px;
+    	font-family:Cooper Std Black;
+    }
+    .buynow:hover
+    {
+    	background-color:red;
+    	color:white;
+    }
+    .model h4
+    {
+    	width:80%;
+    	float:right;
+    	color:#ffffff;
+    	font-size:30px;
+    	font-family:Algerian;
+    	text-decoration:underline;  
+    }
+    .model h4:hover
+    {
+    	color:#ff0000;
+    }
+    .gallery
+    {
+    	width:30%;
+    	float:left;
+    }
+    .gal
+    {
+    	width:25%;
+    	float:left;
+    	margin-left:50px;
+    	
+
+    }
+    .gal img
+    {
+    	height:300px;
+    	width:300px;
+    	opacity:0.8;
+
+
+    }
+    .gal img:hover
+    {
+    	border:5px solid chocolate;
+    	opacity:1;
+    	transform: translate(10deg);
+    }
+    .login
+    {
+    	text-align: center;
+         width:100%;
+    	float:left;
+    	background-image: url("light.jpg");
+    	background-size:100% 100%;
+      margin-bottom:100px;
+    }
+    .login table
+    {
+    	margin-left:250px;
+    	border:5px outset blue;
+    	font-family: Times New Roman;
+    	font-size:20px;
+    	color:blue;
+    }
+    @media screen and (max-width:800px) {
+  .login table{
+    width:50%;
+    text-align:center;
+    margin-left:0px; /* The width is 100%, when the viewport is 800px or smaller */
+  }
+}
+.menu 
+{
+  float:left;
+  width:100%;
+}
+.menu table tr th a
+{
+  text-decoration:none;
+  color:;
+}
+    .button {
+  background-color: #4CAF50;
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+}
+	</style>
+
+	<script>
+		var myIndex=0;
+		function automation()
+		{
+			var i;
+			var x=document.getElementsByClassName("myslides");
+			for(i=0;i<x.length;i++){
+				x[i].style.display="none";
+			}
+			myIndex++;
+			if(myIndex>x.length){
+			myIndex=1	
+			}
+			x[myIndex-1].style.display="block";
+			setTimeout(automation,3000);
+		}
+		function validate()
+		{
+			var uname=document.getElementById("uname").value;
+			var pw=document.getElementById("pw").value;
+			if((uname="admin")&&(pw="12345"))
+			{
+				alert("login successful");
+				window.location.href = "loginadmin.php";
+
+			}
+			else
+			{
+				alert("Invalid login id and password");
+			}
+		}
+	</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body onload="automation()">
+	<body bgcolor="black">
+
+
+	<div class="head">
+		<div class="logo">
+			<img src="logo2.jpg" height="150px" width="200px">
+		</div>
+		<div class="logotxt">
+			<h1>Blueberry Cafe</h1>
+		</div>
+	</div>
+		<div class="menu">
+			
+				<ul>
+					<li>
+					<a href="index.html">Home</a>
+				</li>
+				
+				<li>
+					<a href="about.html">About</a>
+				</li>
+				<li>
+				<a href="menu.html">Menu</a>
+				</li>
+				<li>
+				<a href="gallery.html">Gallery</a>
+				</li>
+				
+				 <li>
+				<a href="book.html">Book</a>
+				</li>
+			</ul>
+		
+	</div>
+	
+	<div class="slider">
+		<img class="myslides" src="1.jpg" height="60px" width="100px">
+		<img class="myslides" src="2.jpg" height="60px" width="100px">
+		<img class="myslides" src="3.webp" height="60px" width="100px">
+		<img class="myslides" src="4.webp" height="60px" width="100px" >
+		<img class="myslides" src="5.jpg" height="60px" width="100px">
+       <!--end slider-->
+
+   </div>
+   <div class="main">
+		<h1>About Us</h1>
+	    <img src="flower.webp" height="400px" width="400px">
+	    <p>Coffee specialists the world over appreciate the particular flavor and overpowering fragrance of ‘Organization Name’. Because of this rising interest in ‘Organization Name’, expanding real estate on the Islands is devoted to coffee development each year.
+
+There are a few diverse developing locales of ‘Organization Name’. From the Big Island of Hawaii, we utilize the most noteworthy review, 100% Kona Coffee in the broiling of Kona Peaberry, Kona Prime, Kona Fancy, and Kona Organic. Three lesser-known assortments of Hawaiian business beans are likewise picking up prevalence here in the Islands, on the Mainland, and abroad. Kauai coffee is a light-bodied coffee with gentle corrosiveness.</p>
+		</div>
+
+
+
+   
+   <div class="home">
+   	<h3>Fresh Coffee In The Morning</h3>
+<div class="banner">
+	<img src="hd.webp" class="image">
+</div>
+
+
+
+<div class="bannertxt">
+   	<div class="text">Enjoy Hot Coffee</div>
+   </div>
+   </div>
+   	<a href="menu.html">Menu<input type="button" id="story" class="buynow" value="Buy Now"></a>
+   	<div class="model">
+   		<h4>Our Cafe Models</h4>
+   	</div>
+   		<div class="gallery">
+<div class="gal">	
+	<div class="img">
+		<img src="inside.jpeg">
+	</div>
+</div>
+</div>
+<div class="gal">	
+	<div class="img">
+		<img src="inside2.jpeg">
+	</div>
+</div>
+<div class="gal">	
+	<div class="img">
+		<img src="inside3.webp">
+		</div>
+	</div>
+
+   	
+   <div class="login">
+    
+      <table>
+        <tr>
+        <th colspan="2">
+          Admin Login
+        </th>
+      </tr>
+     <tr>
+        <th>
+          Username<font color="red"><sup>*</sup></font>
+        </th>
+
+        <th>
+        <input type="text" size="50" id="uname" placeholder="username" required>
+      </th>
+    </tr>
+    <tr>
+        <th>
+          Password<font color="red"><sup>*</sup></font>
+        </th>
+
+        <th>
+        <input type="text" id="pw" size="50" placeholder="password" required>
+      </th>
+    </tr>
+
+      <th colspan="2">
+        <input type="button" onclick="validate()" class="button" value="Login">
+      </th>
+    </tr>
+    <tr>
+      <th colspan="2">
+        
+        <a href="book.html"> <font color="red">Newuser Register Here</a></font><br>
+        <a href="admin.html"><font color="red">Admin Login</a></font>
+  </th>
+  
+     
+    
+    </tr>
+        
+</table>
+
+  
+    
+</div>
+
+   	
+   <div class="footer">
+   	<div class="menu2">
+<table>
+	<tr>
+		<td>
+   		<li><a href="index.html">Home</a></li>
+         <li><a href="about.html">About</a></li>
+       <li><a href="menu.html">Menu</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="book.html">Book</a></li>
+      </td>
+    
+   	
+   </tr>
+</table>
+</div>
+<div class="menu2">
+   		<table>
+   			<tr>
+   				<td>
+   		<li><a href="#">Facebook</a></li>
+   		<li><a href="#">Twitter</a></li>
+   		<li><a href="#">Youtube</a></li>
+   		</td>
+   	</tr>
+   </table>
+   	</div>
+   	<div class="menu2">
+   		<table>
+   			<tr>
+   				<td>
+   		
+   		<li><a href="#">India</a></li>
+   		<li><a href="#">USA</a></li>
+   		<li><a href="#">UK</a></li>
+   		</td>
+   	</tr>
+   </table>
+   	</div>
+   	<div class="menu2">
+   		<table>
+   			<tr>
+   				<td>
+   		
+   		<li><a>Mobile: 9830098300</a></li>
+   		<li><a>Email: blueberrycoffee@gmail.com</a></li>
+
+
+   		</td>
+   	</tr>
+   	<tr>
+   		<td>
+   			<li><a>Map<br><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3680.71888586092!2d88.34068691496189!3d22.701506485116607!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f89ca201f7d453%3A0x83f20b34829d69b4!2sKonnagar%20Coffee%20House!5e0!3m2!1sen!2sin!4v1680852723136!5m2!1sen!2sin" width="300" height="150" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+   		</a>
+   	</li>
+   </td>
+   	</tr>
+   </table>
+   	</div>
+   </div>
+
+
+</body>
+</html>
